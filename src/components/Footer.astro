@@ -1,0 +1,174 @@
+<footer class="footer">
+    <div class="container">
+        <div class="footer-content">
+            <div class="footer-section">
+                <div class="footer-logo">
+                    <h3>⚡ Электрик</h3>
+                    <p>Профессиональные электромонтажные работы в Кисловодске</p>
+                </div>
+                <div class="footer-contact">
+                    <p><strong>Телефон:</strong> +7 (900) 123-45-67</p>
+                    <p><strong>Режим работы:</strong> Круглосуточно</p>
+                    <p><strong>Выезд:</strong> В пределах Кисловодска</p>
+                </div>
+            </div>
+            
+            <div class="footer-section">
+                <h4>Наши услуги</h4>
+                <ul>
+                    <li><a href="/services">Ремонт проводки</a></li>
+                    <li><a href="/services">Срочный выезд</a></li>
+                    <li><a href="/services">Установка оборудования</a></li>
+                    <li><a href="/services">Проектирование</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h4>Информация</h4>
+                <ul>
+                    <li><a href="/about">О нас</a></li>
+                    <li><a href="/contact">Контакты</a></li>
+                    <li><a href="/services">Все услуги</a></li>
+                    <li><a href="/contact">Заказать услугу</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h4>Работаем 24/7</h4>
+                <div class="emergency-info">
+                    <p class="emergency-text">Экстренный вызов электрика</p>
+                    <a href="tel:+79001234567" class="emergency-btn">Позвонить сейчас</a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2024 Электрик Кисловодск. Все права защищены.</p>
+            <p>Лицензия на электромонтажные работы</p>
+        </div>
+    </div>
+</footer>
+
+<style is:global>
+.footer {
+    background: linear-gradient(135deg, #1e293b, #334155);
+    color: white;
+    padding: 3rem 0 1rem;
+}
+
+.footer-content {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+    margin-bottom: 2rem;
+}
+
+.footer-section h3 {
+    color: #3b82f6;
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+    font-weight: 700;
+}
+
+.footer-section h4 {
+    color: #e2e8f0;
+    font-size: 1.125rem;
+    margin-bottom: 1rem;
+    font-weight: 600;
+}
+
+.footer-logo p {
+    color: #cbd5e1;
+    margin-bottom: 1.5rem;
+}
+
+.footer-contact p {
+    color: #cbd5e1;
+    margin-bottom: 0.5rem;
+}
+
+.footer-contact strong {
+    color: #e2e8f0;
+}
+
+.footer-section ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-section li {
+    margin-bottom: 0.5rem;
+}
+
+.footer-section a {
+    color: #cbd5e1;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.footer-section a:hover {
+    color: #3b82f6;
+}
+
+.emergency-info {
+    background: rgba(220, 38, 38, 0.1);
+    padding: 1rem;
+    border-radius: 8px;
+    border: 1px solid rgba(220, 38, 38, 0.3);
+}
+
+.emergency-text {
+    color: #fca5a5;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+    font-size: 0.875rem;
+}
+
+.emergency-btn {
+    display: inline-block;
+    background: linear-gradient(135deg, #dc2626, #b91c1c);
+    color: white;
+    padding: 8px 16px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.875rem;
+    transition: all 0.3s ease;
+}
+
+.emergency-btn:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 4px 15px rgba(220, 38, 38, 0.4);
+}
+
+.footer-bottom {
+    border-top: 1px solid #475569;
+    padding-top: 1rem;
+    text-align: center;
+    color: #94a3b8;
+}
+
+.footer-bottom p {
+    margin: 0.25rem 0;
+    font-size: 0.875rem;
+}
+
+@media (max-width: 768px) {
+    .footer {
+        padding: 2rem 0 1rem;
+    }
+    
+    .footer-content {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+    
+    .footer-section h3 {
+        font-size: 1.25rem;
+    }
+    
+    .footer-section h4 {
+        font-size: 1rem;
+    }
+}
+</style>
